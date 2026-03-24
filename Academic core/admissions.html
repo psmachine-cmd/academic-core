@@ -1,0 +1,109 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Admissions - Summit Crest University</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <h2>Summit Crest University</h2>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="admissions">
+      <h1>Admissions</h1>
+
+      <h2>Admission Requirements</h2>
+
+      <ul>
+        <li>KCSE Mean Grade of C+ and above for Undergraduate programs</li>
+        <li>KCSE Mean Grade of C- and above for Diploma programs</li>
+        <li>Completed application form</li>
+        <li>Copies of academic certificates</li>
+      </ul>
+
+      <h2>Application Process</h2>
+
+      <ol>
+        <li>Fill in the online application form</li>
+        <li>Submit required academic documents</li>
+        <li>Pay the application fee</li>
+        <li>Receive admission confirmation</li>
+      </ol>
+
+      <h2>Tuition Fees</h2>
+
+      <table border="1">
+        <tr>
+          <th>Program</th>
+          <th>Duration</th>
+          <th>Annual Fees</th>
+        </tr>
+
+        <tr>
+          <td>Undergraduate</td>
+          <td>4 Years</td>
+          <td>Ksh 120,000</td>
+        </tr>
+
+        <tr>
+          <td>Diploma</td>
+          <td>2-3 Years</td>
+          <td>Ksh 80,000</td>
+        </tr>
+
+        <tr>
+          <td>Certificate</td>
+          <td>1 Year</td>
+          <td>Ksh 45,000</td>
+        </tr>
+      </table>
+
+      <h2>Application Form</h2>
+
+      <form onsubmit="return validateForm()">
+
+<label>Full Name</label><br />
+<input type="text" id="fullName" placeholder="Enter your name"/><br /><br />
+
+<label>Email</label><br />
+<input type="email" id="email" placeholder="Enter your email"/><br /><br />
+
+<label>Phone Number</label><br />
+<input type="text" id="phone" placeholder="Enter phone number"/><br /><br />
+
+<label>Program Applying For</label><br />
+<select id="program">
+  <option value="">--Select Program--</option>
+  <option>Business Administration</option>
+  <option>Computer Science</option>
+  <option>Information Technology</option>
+  <option>Civil Engineering</option>
+</select><br /><br />
+
+<button type="submit">Submit Application</button>
+
+</form>
+    </section>
+
+    <footer>
+      <p>Onyango Peter Warioba Andal</p>
+      <p>BCS-05-0073/2024</p>
+      <p>© 2026 Summit Crest University. All Rights Reserved.</p>
+    </footer>
+    <script src="js/java.js"></script>
+</body>
+  </body>
+</html>
